@@ -1,0 +1,47 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+!terraform/environments/*/terraform.tfvars
+crash.log
+
+# Java / Maven
+app/target/
+*.class
+*.jar
+*.war
+*.ear
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Secrets
+*.pem
+*.key
+.env
+.env.*
+
+# Monitoring data
+prometheus-data/
+grafana-data/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OMC
+.omc/
+

@@ -1,0 +1,12 @@
+aws_region           = "ap-south-1"
+project_name         = "bookstore"
+environment          = "staging"
+vpc_cidr             = "10.0.0.0/16"
+availability_zones   = ["ap-south-1a", "ap-south-1b"]
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.10.0/24", "10.0.20.0/24"]
+db_instance_class    = "db.t3.micro"
+db_name              = "bookstore"
+app_cpu              = 256
+app_memory           = 512
+app_desired_count    = 1
